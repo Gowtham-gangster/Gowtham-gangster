@@ -32,10 +32,10 @@ I'm a developer based in **Hyderabad** who enjoys building practical, end-to-end
 
 ### 🔒 Privacy & Security (Android + Backend)
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| **[PrivacyChat-App](https://github.com/Gowtham-gangster/PrivacyChat-App)** | End-to-end encrypted 1:1 private Android messenger with X3DH, Double Ratchet, encrypted attachments, SQLCipher, and WebRTC voice/video calls. | `Kotlin` `Jetpack Compose` `Spring Boot` `PostgreSQL` `WebRTC` `STOMP` `Coturn` |
-| **[MyVault](https://github.com/Gowtham-gangster/MyVault)** | Offline-first Android vault for private photos, documents, and notes with AES-256-GCM encryption, biometric/PIN lock, encrypted backups, and zero internet permission. | `Kotlin` `Jetpack Compose` `Material 3` `Room` `Android Keystore` |
+| Project | Description | Links | Stack |
+| --- | --- | :---: | --- |
+| **[PrivacyChat-App](https://github.com/Gowtham-gangster/PrivacyChat-App)** | End-to-end encrypted 1:1 private Android messenger with X3DH, Double Ratchet, encrypted attachments, SQLCipher, and WebRTC voice/video calls. | [Code](https://github.com/Gowtham-gangster/PrivacyChat-App) | `Kotlin` `Jetpack Compose` `Java` `Spring Boot` `PostgreSQL` `WebRTC` `STOMP` `Coturn` |
+| **[MyVault](https://github.com/Gowtham-gangster/MyVault)** | Offline-first Android vault for private photos, documents, and notes with AES-256-GCM encryption, biometric/PIN lock, encrypted backups, and zero internet permission. | [Download APK](https://github.com/Gowtham-gangster/MyVault/releases/latest/download/MyVault.apk) | `Kotlin` `Jetpack Compose` `Material 3` `Room` `Android Keystore` |
 
 ---
 
@@ -45,7 +45,7 @@ I'm a developer based in **Hyderabad** who enjoys building practical, end-to-end
 | --- | --- | :---: | --- |
 | **[Slack-Workspace-AI-Assistant](https://github.com/Gowtham-gangster/Slack-Workspace-AI-Assistant)** | AI-powered Slack workspace intelligence platform with RAG semantic search, Kanban action center, React Flow knowledge graph, and analytics. | [Live Demo](https://slack-workspace-ai-assistant.vercel.app) | `Next.js` `TypeScript` `Express` `MySQL` `Gemini` `Slack MCP` `React Flow` |
 | **[Interview-Trainer](https://github.com/Gowtham-gangster/Interview-Trainer)** | End-to-end AI interview prep platform with resume analysis, RAG-backed coaching, voice mock interviews, and scored readiness reports via an 8-agent system. | [Live Demo](https://interview-trainer-tau.vercel.app) | `Next.js` `TypeScript` `IBM watsonx` `RAG` `Prisma` `PostgreSQL` `PWA` |
-| **[Image-Processing](https://github.com/Gowtham-gangster/Image-Processing)** | Mask-aware hybrid person identification system for CCTV surveillance with face/body fusion, liveness detection, multi-camera tracking, and a live monitoring dashboard. | [Live Demo](https://image-processing-mu-two.vercel.app) | `Python` `FastAPI` `OpenCV` `YOLO` `FAISS` `DeepSORT` `React` `Docker` |
+| **[Image-Processing](https://github.com/Gowtham-gangster/Image-Processing)** | Mask-aware hybrid person identification system for CCTV surveillance with face/body fusion, liveness detection, multi-camera tracking, and a live monitoring dashboard. | [UI Preview](https://image-processing-mu-two.vercel.app) | `Python` `FastAPI` `OpenCV` `YOLO` `FAISS` `DeepSORT` `React` `Docker` |
 | **[Neon-Slice-Game](https://github.com/Gowtham-gangster/Neon-Slice-Game)** | Real-time, 100% on-device hand-tracking arcade game for Web & Android with gesture controls, One Euro Filter smoothing, pooled Canvas engine, and offline progression. | [Live Demo](https://neon-slice-game.vercel.app) | `TypeScript` `MediaPipe` `Vite` `HTML5 Canvas` `Capacitor` `Android` |
 
 ---
@@ -55,7 +55,7 @@ I'm a developer based in **Hyderabad** who enjoys building practical, end-to-end
 | Project | Description | Links | Stack |
 | --- | --- | :---: | --- |
 | **[SmartPrescription](https://github.com/Gowtham-gangster/SmartPrescription)** | Accessible medication reminder and prescription management web app with OCR scanning, voice reminders, caregiver sharing, and elderly mode. | [Live Demo](https://smart-prescription.vercel.app) | `React` `TypeScript` `Tailwind CSS` `Supabase` `Tesseract.js` `Zustand` |
-| **[PauseFlow-Reminder-App](https://github.com/Gowtham-gangster/PauseFlow-Reminder-App)** | Cross-platform digital wellness app for hydration and 20-20-20 eye-break reminders with background scheduling and real-time sync across Web, Android, and Windows. | [Live Demo](https://pauseflow-break-reminder-app.vercel.app) | `React` `TypeScript` `Capacitor` `Electron` `Supabase` `Recharts` |
+| **[PauseFlow-Reminder-App](https://github.com/Gowtham-gangster/PauseFlow-Reminder-App)** | Cross-platform digital wellness app for hydration and 20-20-20 eye-break reminders with background scheduling and real-time sync across Web, Android, and Windows. | [Live Demo](https://pauseflow-break-reminder-app.vercel.app) · [Android APK](https://github.com/Gowtham-gangster/PauseFlow-Reminder-App/raw/main/releases/android/PauseFlow.apk) | `React` `TypeScript` `Capacitor` `Electron` `Supabase` `Recharts` |
 
 ---
 
@@ -63,7 +63,7 @@ I'm a developer based in **Hyderabad** who enjoys building practical, end-to-end
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| **[SmartScrapper](https://github.com/Gowtham-gangster/SmartScrapper)** | Full-stack web scraping platform for e-commerce, news, courses, and research papers with scheduled jobs, `robots.txt` checking, and CSV/PDF export. | `Java` `Spring Boot` `Thymeleaf` `MySQL` `Jsoup` `Selenium` `Puppeteer` `Docker` |
+| **[SmartScrapper](https://github.com/Gowtham-gangster/SmartScrapper)** | Full-stack web scraping platform for e-commerce, news, courses, and research papers with scheduled scraping jobs and CSV/PDF export. | `Java` `Spring Boot` `Thymeleaf` `MySQL` `Jsoup` `Selenium` `Puppeteer` `Docker` |
 
 ---
 
