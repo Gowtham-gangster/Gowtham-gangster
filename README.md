@@ -15,8 +15,9 @@ Final-year B.Tech CSE student in Hyderabad who has already shipped a live platfo
 
 ## Highlights
 
-| 🎓 **Education** | B.Tech, Computer Science &amp; Engineering, MLR Institute of Technology · CGPA **8.85 / 10** · graduating May 2027 |
+| Highlight | Details |
 | --- | --- |
+| 🎓 **Education** | B.Tech, Computer Science &amp; Engineering, MLR Institute of Technology · CGPA **8.85 / 10** · graduating May 2027 |
 | 💼 **Client work** | Freelance Web Developer for Sairam Elite Living (Jul – Sep 2026): designed, built and deployed a two-part production platform |
 | 🧑‍💻 **Internships** | IBM SkillsBuild AI &amp; Cloud · Pegasystems National Internship Program · SmartBridge MERN Stack · ServiceNow · AXCENTRA Web Development |
 | 🎯 **Target roles** | Software Engineer · Java Developer · Full-Stack Developer · AI Application Developer |
@@ -33,27 +34,27 @@ Final-year B.Tech CSE student in Hyderabad who has already shipped a live platfo
 <p><a href="https://sai-ram-elite-living-pg-hostel.vercel.app"><b>Live site &rarr;</b></a> &nbsp;·&nbsp; Private client code</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://interview-trainer-tau.vercel.app"><img src="assets/interview.jpg" alt="AI Interview Trainer screenshot" width="100%"></a>
-<h3>AI Interview Trainer</h3>
-<p>Interview preparation with resume analysis, RAG-backed coaching, voice mock interviews and scored readiness reports, driven by an 8-agent system.</p>
-<p><code>Next.js</code> <code>IBM watsonx</code> <code>RAG</code> <code>Prisma</code> <code>PostgreSQL</code></p>
-<p><a href="https://interview-trainer-tau.vercel.app"><b>Live demo &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/Gowtham-gangster/Interview-Trainer"><b>Code</b></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://slack-workspace-ai-assistant.vercel.app"><img src="assets/slack.jpg" alt="Slack Workspace AI Assistant screenshot" width="100%"></a>
-<h3>Slack Workspace AI Assistant</h3>
-<p>Turns Slack history into answers and actions: semantic search, action tracking, a knowledge graph and analytics.</p>
-<p><code>Next.js</code> <code>Express</code> <code>MySQL</code> <code>Gemini</code> <code>Slack MCP</code></p>
-<p><a href="https://slack-workspace-ai-assistant.vercel.app"><b>Live demo &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/Gowtham-gangster/Slack-Workspace-AI-Assistant"><b>Code</b></a></p>
-</td>
-<td width="50%" valign="top">
 <a href="https://pauseflow-break-reminder-app.vercel.app"><img src="assets/pauseflow.jpg" alt="PauseFlow screenshot" width="100%"></a>
 <h3>PauseFlow</h3>
 <p>Hydration and 20-20-20 eye-break reminders with background scheduling and real-time sync across Web, Android and Windows.</p>
 <p><code>React</code> <code>Capacitor</code> <code>Electron</code> <code>Supabase</code></p>
 <p><a href="https://pauseflow-break-reminder-app.vercel.app"><b>Live demo &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/Gowtham-gangster/PauseFlow-Reminder-App/raw/main/releases/android/PauseFlow.apk"><b>APK</b></a> &nbsp;·&nbsp; <a href="https://github.com/Gowtham-gangster/PauseFlow-Reminder-App"><b>Code</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Gowtham-gangster/MyVault"><img src="assets/myvault.jpg" alt="MyVault" width="100%"></a>
+<h3>MyVault</h3>
+<p>An offline Android vault for private photos, documents and notes, with AES-256-GCM encryption, biometric/PIN lock, encrypted backups and no internet permission.</p>
+<p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Room</code> <code>Android Keystore</code></p>
+<p><a href="https://github.com/Gowtham-gangster/MyVault/releases/latest/download/MyVault.apk"><b>Download APK &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/Gowtham-gangster/MyVault"><b>Code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://neon-slice-game.vercel.app"><img src="assets/neon.jpg" alt="Neon Slice" width="100%"></a>
+<h3>Neon Slice</h3>
+<p>A real-time hand-tracking arcade game for Web and Android, with gesture controls and all processing on the device.</p>
+<p><code>TypeScript</code> <code>MediaPipe</code> <code>Canvas</code> <code>Capacitor</code></p>
+<p><a href="https://neon-slice-game.vercel.app"><b>Play &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/Gowtham-gangster/Neon-Slice-Game"><b>Code</b></a></p>
 </td>
 </tr>
 </table>
@@ -62,10 +63,10 @@ Final-year B.Tech CSE student in Hyderabad who has already shipped a live platfo
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
+| **AI Interview Trainer** | Resume analysis, RAG-backed coaching and voice mock interviews with an 8-agent system | Next.js, IBM watsonx, PostgreSQL | [Code](https://github.com/Gowtham-gangster/Interview-Trainer) · [Demo](https://interview-trainer-tau.vercel.app) |
+| **Slack Workspace AI Assistant** | Semantic search, action tracking and a knowledge graph over Slack history | Next.js, Express, MySQL, Gemini | [Code](https://github.com/Gowtham-gangster/Slack-Workspace-AI-Assistant) · [Demo](https://slack-workspace-ai-assistant.vercel.app) |
 | **PrivacyChat** | End-to-end encrypted Android messenger (X3DH, Double Ratchet) with voice and video calls | Kotlin, Spring Boot, PostgreSQL, WebRTC | [Code](https://github.com/Gowtham-gangster/PrivacyChat-App) |
-| **MyVault** | Offline Android vault with AES-256-GCM encryption and no internet permission | Kotlin, Jetpack Compose, Room | [Code](https://github.com/Gowtham-gangster/MyVault) · [APK](https://github.com/Gowtham-gangster/MyVault/releases/latest/download/MyVault.apk) |
 | **Mask-Aware Person ID** | CCTV identification with face/body fusion, liveness detection and multi-camera tracking | Python, FastAPI, OpenCV, YOLO, FAISS | [Code](https://github.com/Gowtham-gangster/Image-Processing) · [UI preview](https://image-processing-mu-two.vercel.app) |
-| **Neon Slice** | Hand-tracking arcade game that runs fully on-device | TypeScript, MediaPipe, Capacitor | [Code](https://github.com/Gowtham-gangster/Neon-Slice-Game) · [Play](https://neon-slice-game.vercel.app) |
 | **SmartPrescription** | Medication reminders with OCR scanning and caregiver sharing | React, TypeScript, Supabase | [Code](https://github.com/Gowtham-gangster/SmartPrescription) · [Demo](https://smart-prescription.vercel.app) |
 | **SmartScrapper** | Scheduled web scraping with CSV/PDF export | Java, Spring Boot, MySQL, Selenium | [Code](https://github.com/Gowtham-gangster/SmartScrapper) |
 
